@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.4.1
+- Fenster-Reiter besser lesbar, mehr Platz für den Chat in kleinen Programmfenstern.
+
 ## 0.4.0
 - Der Koordinator öffnet selbst eigene Fenster für Teilaufgaben, mehrere arbeiten gleichzeitig.
 - Einstellbar, wie viele Fenster gleichzeitig arbeiten.
