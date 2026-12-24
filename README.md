@@ -2,6 +2,10 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.9.0
+- Bilder und Dateien direkt im Chat, mit Vorschau und Download.
+- PDF, Word und Excel erstellen, Bilder über das eigene ChatGPT-Abo.
+
 ## 0.8.0
 - Eigener Browser mit Tabs, den das Team selbst bedient. Vor dem Eintragen, Absenden, Kaufen und Löschen fragt es nach.
 
