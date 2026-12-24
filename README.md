@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.8.0
+- Eigener Browser mit Tabs, den das Team selbst bedient. Vor dem Eintragen, Absenden, Kaufen und Löschen fragt es nach.
+
 ## 0.7.1
 - Vorschlag, welches Modell für welche Rolle gut ist, für Programmieren und für Texte.
 
