@@ -2,6 +2,10 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.4.0
+- Der Koordinator öffnet selbst eigene Fenster für Teilaufgaben, mehrere arbeiten gleichzeitig.
+- Einstellbar, wie viele Fenster gleichzeitig arbeiten.
+
 ## 0.3.1
 - Verbrauch von Claude und ChatGPT wird angezeigt.
 - Eigenes Feld mit der fertigen Antwort unter den Chats.
