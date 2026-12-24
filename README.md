@@ -2,6 +2,10 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.6.0
+- Hauptfarbe frei wählbar.
+- Konto auf dem eigenen Rechner mit Name und Bild, nutzbar ab 16.
+
 ## 0.5.0
 - Chats und Projekte aus dem Datenexport von Claude und ChatGPT einlesen, durchsuchen und dem Team mitgeben.
 
