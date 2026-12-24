@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.7.1
+- Vorschlag, welches Modell für welche Rolle gut ist, für Programmieren und für Texte.
+
 ## 0.7.0
 - Gemini als drittes Modell, über die eigene Google-Anmeldung.
 - Modelle mit erreichtem Limit werden ausgegraut und von selbst wieder frei.
