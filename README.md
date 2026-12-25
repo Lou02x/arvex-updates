@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.11.0
+- ARVEX Plus kostenlos testen: Designer und Übersetzer, die bei passenden Aufträgen von selbst dazukommen.
+
 ## 0.10.1
 - Bereich „ARVEX Plus“ mit geplanten Funktionen und Preisen (in Bearbeitung).
 
