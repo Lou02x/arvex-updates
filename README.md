@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.14.0
+- Dateien einfügen per Büroklammer, Hineinziehen oder Strg+V: Bilder, PDF, Word, Excel, PowerPoint und Textdateien.
+
 ## 0.13.1
 - Die Werkstatt öffnet sich nur noch mit einem Entwicklercode.
 
