@@ -2,6 +2,10 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.13.0
+- Große Dateien werden vollständig gelesen, das Team kann Projekte durchsuchen.
+- Werkstatt für den Quellcode von ARVEX: Vorschau, Tests und Bauen in der App.
+
 ## 0.12.0
 - ARVEX fragt am Anfang nach dem Projektnamen und erstellt den Ordner dafür automatisch.
 
