@@ -2,6 +2,12 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.10.0
+- Auswahl, welche KI kleine Aufträge allein erledigt. Das spart Limit.
+- KIs einzeln ausschalten.
+- Einfache Ansicht mit Auftrag und Antwort.
+- Mindestalter 18.
+
 ## 0.9.0
 - Bilder und Dateien direkt im Chat, mit Vorschau und Download.
 - PDF, Word und Excel erstellen, Bilder über das eigene ChatGPT-Abo.
