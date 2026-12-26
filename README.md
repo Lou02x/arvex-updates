@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.19.0
+- ARVEX Plus (kostenlos zum Testen): eigene Rollen anlegen, neun fertige Vorlagen und bis zu 8 Fenster gleichzeitig.
+
 ## 0.18.0
 - Limit erreicht: Die KI beendet ihre Aufgabe, gibt sie mit dem bisherigen Stand an eine andere weiter und geht aus. Ist das Limit wieder frei, geht sie von selbst an und bekommt ihre Rollen zurück.
 
