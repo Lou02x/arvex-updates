@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.16.0
+- Telefonieren: „Anrufen“ drücken und frei sprechen, mit Stimmen zum Auswählen. Läuft über das eigene ChatGPT-Abo.
+
 ## 0.15.0
 - Grok als weitere KI über das eigene Grok-Konto, Perplexity mit eigenem API-Schlüssel (kostet extra).
 - Direktnachrichten: Jede KI kennt das Letzte aus den Chats der anderen.
