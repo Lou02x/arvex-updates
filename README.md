@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.18.0
+- Limit erreicht: Die KI beendet ihre Aufgabe, gibt sie mit dem bisherigen Stand an eine andere weiter und geht aus. Ist das Limit wieder frei, geht sie von selbst an und bekommt ihre Rollen zurück.
+
 ## 0.17.0
 - Sprache beim Start wählen: Deutsch oder Englisch, später in den Einstellungen änderbar. Die KIs antworten in dieser Sprache.
 - Anruf: Stimmen laden zuverlässiger, bei Fehlern steht der genaue Grund dabei.
