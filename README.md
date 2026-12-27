@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.21.2
+- Großeltern-Modus: Krakso Plus gilt jetzt auch dort, mit Vorlagen, Designer, Übersetzer und eigenen Rollen. Das Aussehen ist wieder wie in 0.21.0.
+
 ## 0.21.1
 - Großeltern-Modus: sieht jetzt aus wie die normale Ansicht, nur größer und einfacher. Antworten sind so vollständig wie sonst. Der helle Hintergrund bleibt als Wahl.
 - Krakso Plus: geplanter Preis jetzt 4,99 € im Monat oder 49,90 € im Jahr.
