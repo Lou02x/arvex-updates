@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.21.0
+- Großeltern-Modus: große Schrift, eine Frage, eine Antwort, wenige große Knöpfe, auf Wunsch zum Vorlesen. Einmal einrichten, danach mit einem Klick links an und unten rechts wieder aus.
+
 ## 0.20.1
 - Windows: Die Krake erscheint jetzt auch in der Taskleiste, im Startmenü und auf dem Desktop, wo bisher das alte Symbol stehen blieb.
 
