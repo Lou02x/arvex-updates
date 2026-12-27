@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.20.1
+- Windows: Die Krake erscheint jetzt auch in der Taskleiste, im Startmenü und auf dem Desktop, wo bisher das alte Symbol stehen blieb.
+
 ## 0.20.0
 - Aus ARVEX wird Krakso: neuer Name und ein eigenes Gesicht. Die Krake zeigt, was gerade los ist, zum Beispiel ob das Team arbeitet oder pausiert.
 - Projekte, Chats, Einstellungen und Verbindungen bleiben erhalten.
