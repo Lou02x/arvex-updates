@@ -1,6 +1,10 @@
-# ARVEX Updates
+# Krakso Updates
 
-Hier holt sich die Desktop-App ARVEX ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. ARVEX prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
+Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
+
+## 0.20.0
+- Aus ARVEX wird Krakso: neuer Name und ein eigenes Gesicht. Die Krake zeigt, was gerade los ist, zum Beispiel ob das Team arbeitet oder pausiert.
+- Projekte, Chats, Einstellungen und Verbindungen bleiben erhalten.
 
 ## 0.19.0
 - ARVEX Plus (kostenlos zum Testen): eigene Rollen anlegen, neun fertige Vorlagen und bis zu 8 Fenster gleichzeitig.
