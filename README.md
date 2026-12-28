@@ -2,6 +2,9 @@
 
 Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.21.4
+- Krakso Plus ist noch kostenlos: Die Preise sind durchgestrichen, daneben steht 0 €.
+
 ## 0.21.3
 - Das Fragefeld nimmt jetzt immer Eingaben an, auch während Krakso sich noch verbindet. Deine Frage wartet kurz, statt verloren zu gehen, und Krakso sagt, wenn eine Verbindung fehlt.
 
