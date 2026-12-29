@@ -2,6 +2,11 @@
 
 Hier holt sich die Desktop-App Krakso (bis 0.19 ARVEX) ihre Updates. Die Dateien sind für die App gedacht und müssen nicht von Hand geladen werden. Krakso prüft bei jedem Update die Unterschrift und nimmt nur echte Fassungen an.
 
+## 0.22.0
+- Der Anruf geht wieder: Krakso hört und spricht jetzt selbst auf dem Rechner, ohne OpenAIs Anrufdienst.
+- Eine feste, sanfte weibliche Stimme, keine Auswahl mehr.
+- Telefonieren geht mit jeder verbundenen KI, ChatGPT ist nicht mehr nötig. Beim ersten Anruf lädt Krakso einmal etwa 300 MB.
+
 ## 0.21.4
 - Krakso Plus ist noch kostenlos: Die Preise sind durchgestrichen, daneben steht 0 €.
 
